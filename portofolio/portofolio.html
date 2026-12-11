@@ -1,309 +1,138 @@
 <!doctype html>
-<html lang="id" class="scroll-smooth">
+<html lang="id">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfolio Mang Agus</title>
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
-    />
-    <link rel="stylesheet" href="./css/output.css" />
+    <meta name="theme-color" content="#112e28" />
+    <meta name="description" content="Portofolio Mang Agus, pelajar RPL yang sedang mendalami backend development dengan PHP dan SQL. Kenali saya dan lihat projek yang saya kerjakan." />
+    <title>Mang Agus — Portofolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <script src="./js/main.js" defer></script>
   </head>
-  <body class="bg-paper font-main text-ink">
-    <header class="sticky top-0 z-10 border-b border-line bg-paper/90">
-      <nav
-        class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4"
-      >
-        <a href="#hero" class="flex items-center gap-3">
-          <img src="./assets/logo.png" alt="Logo Mang Agus" class="w-24" />
-        </a>
-
-        <ul
-          class="hidden items-center gap-6 text-sm font-bold text-muted md:flex"
-        >
-          <li>
-            <a
-              href="#about"
-              class="transition duration-300 ease-in-out hover:text-ocean"
-              >About</a
-            >
-          </li>
-          <li>
-            <a
-              href="#skills"
-              class="transition duration-300 ease-in-out hover:text-ocean"
-              >Skills</a
-            >
-          </li>
-          <li>
-            <a
-              href="#projects"
-              class="transition duration-300 ease-in-out hover:text-ocean"
-              >Projects</a
-            >
-          </li>
-          <li>
-            <a
-              href="#contact"
-              class="transition duration-300 ease-in-out hover:text-ocean"
-              >Contact</a
-            >
-          </li>
-        </ul>
-
-        <a
-          href="#contact"
-          class="rounded-full bg-ocean px-4 py-2 text-sm font-bold text-white transition duration-300 ease-in-out hover:bg-sky"
-        >
-          Say hello
-        </a>
-      </nav>
+  <body>
+    <a class="skip-link" href="#main">Lewati ke konten</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="site-name" href="#home" aria-label="Mang Agus, beranda">mang<span>agus.</span></a>
+        <nav aria-label="Navigasi utama">
+          <a href="#projects">Projek</a>
+          <a href="#about">Tentang</a>
+        </nav>
+      </div>
     </header>
 
-    <main>
-      <section
-        id="hero"
-        class="mx-auto grid max-w-6xl gap-10 px-5 py-12 md:grid-cols-2 md:items-center lg:py-20"
-      >
-        <div>
-          <p
-            class="inline-block rounded-full bg-sun px-4 py-2 text-sm font-black text-ocean"
-          >
-            Frontend Learner + Future Full Stack Developer
-          </p>
-
-          <h1 class="mt-5 text-4xl font-black leading-tight md:text-5xl">
-            Hi, saya Mang Agus. Saya membangun website sederhana, rapi, dan
-            responsif.
-          </h1>
-
-          <p class="mt-5 text-lg leading-8 text-muted">
-            Portfolio ini dibuat dengan HTML dan Tailwind CSS. Saya memakai
-            warna yang cerah, layout yang ringan, dan tampilan yang tetap enak
-            dibaca di mobile maupun desktop.
-          </p>
-
-          <div class="mt-7 flex flex-col gap-3 sm:flex-row">
-            <a
-              href="#projects"
-              class="rounded-full bg-ocean px-7 py-3 text-center font-black text-white transition duration-300 ease-in-out hover:bg-sky"
-            >
-              Lihat Project
-            </a>
-            <a
-              href="#about"
-              class="rounded-full border-2 border-ocean/20 bg-white px-7 py-3 text-center font-black text-ocean transition duration-300 ease-in-out hover:bg-ice"
-            >
-              Kenalan Dulu
-            </a>
-          </div>
+    <main id="main">
+      <section class="hero container" id="home" aria-labelledby="hero-title">
+        <h1 id="hero-title">Halo, saya<br />Mang Agus.</h1>
+        <p class="hero-description">Saya sedang mendalami backend development.<br class="desktop-break" /> Sedang belajar melalui projek website dengan PHP dan SQL.</p>
+        <div class="hero-sketch" aria-hidden="true">
+          <svg viewBox="0 0 240 132" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="120" cy="119" rx="106" ry="7" fill="#1a3b32" />
+            <g class="sketch-window">
+              <rect x="23" y="37" width="119" height="78" rx="16" fill="#224439" stroke="#638971" stroke-width="2" />
+              <path d="M24 58H141" stroke="#638971" stroke-width="2" />
+              <circle cx="38" cy="48" r="2.5" fill="#b7d0b3" />
+              <circle cx="48" cy="48" r="2.5" fill="#638971" />
+              <path d="M48 74L40 82L48 90M65 74L73 82L65 90M59 72L54 92" stroke="#b7d0b3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M89 78H122M89 88H111" stroke="#638971" stroke-width="3" stroke-linecap="round" />
+            </g>
+            <g class="sketch-sprout">
+              <path d="M180 79V43" stroke="#a8c3ad" stroke-width="3" stroke-linecap="round" />
+              <path d="M180 54C157 55 152 40 153 31C171 29 181 39 180 54Z" fill="#7ba185" />
+              <path d="M180 41C178 23 192 14 206 16C206 33 195 42 180 41Z" fill="#b7d0b3" />
+            </g>
+            <path d="M155 78V108C155 119 207 119 207 108V78" fill="#365b49" stroke="#a8c3ad" stroke-width="2" />
+            <path d="M155 93C155 104 207 104 207 93M155 104C155 115 207 115 207 104" stroke="#a8c3ad" stroke-width="2" />
+            <ellipse cx="181" cy="78" rx="26" ry="8" fill="#638971" stroke="#a8c3ad" stroke-width="2" />
+          </svg>
         </div>
+        <span class="hero-leaf leaf-left" aria-hidden="true"></span>
+        <span class="hero-leaf leaf-right" aria-hidden="true"></span>
+      </section>
 
-        <div class="mx-auto max-w-sm md:max-w-md">
-          <div class="rounded-t-full p-3">
-            <img
-              src="./assets/profile.jpg"
-              alt="Foto profile Mang Agus"
-              class="w-full rounded-t-full"
-            />
+      <section class="projects container section" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading"><h2 id="projects-title">Projek saya</h2><p>Hasil dari proses belajar saya.</p></div>
+        <div class="project-list">
+          <article class="project-card" aria-labelledby="orders-title">
+            <div class="project-copy">
+              <span class="project-category">Backend · PHP &amp; MySQL</span>
+              <h3 id="orders-title">Pemesanan Ayam</h3>
+              <p>Website CRUD untuk mencatat pesanan ayam restoran, mengelola jenis dan jumlah pesanan, serta memperbarui status pengiriman.</p>
+              <div class="project-actions">
+                <a class="project-visit project-main-link" href="https://web-pemesanan-ayam.great-site.net/index_pesanan.php" target="_blank" rel="noopener noreferrer" aria-label="Buka website Pemesanan Ayam">Buka website</a>
+                <a class="project-visit project-repo-link" href="https://github.com/komang-agus/web-pemesanan-ayam" target="_blank" rel="noopener noreferrer" aria-label="Lihat kode Pemesanan Ayam di GitHub">GitHub</a>
+              </div>
+            </div>
+            <div class="project-preview project-preview--orders"><img src="./assets/proyek/pemesanan-ayam/daftar-pesanan.png" width="3024" height="1726" alt="Halaman Daftar Pesanan dengan nama restoran, jenis dan jumlah pesanan, status pengiriman, serta tombol tambah, edit, dan hapus." loading="lazy" /></div>
+          </article>
+          <a class="project-card" href="https://www.figma.com/design/zFzaoJ03WmPOwYLNmeCRsS/Untitled?node-id=0-1" target="_blank" rel="noopener noreferrer" aria-label="Buka desain Ruang Belajar di Figma">
+            <div class="project-copy">
+              <span class="project-category">Desain website · Figma</span>
+              <h3>Ruang Belajar</h3>
+              <p>Desain website bimbingan belajar dengan halaman utama, daftar produk belajar, dan pilihan paket belajar.</p>
+              <span class="project-visit">Lihat desain di Figma</span>
+            </div>
+            <div class="project-preview"><img src="./assets/proyek/ruang-belajar/halaman-utama.png" width="3024" height="1964" alt="Preview desain website bimbingan belajar Ruang Belajar" loading="lazy" /></div>
+          </a>
+        </div>
+      </section>
+
+      <section class="about-section container section" id="about" aria-labelledby="about-title">
+        <div class="about-grid">
+          <article class="about-card">
+            <h2 id="about-title">Tentang saya</h2>
+            <div class="about-intro">
+              <img class="portrait" src="./assets/mang-agus.png" width="1254" height="1254" alt="Foto Mang Agus mengenakan seragam sekolah" loading="lazy" />
+              <div>
+                <p>Saya I Komang Nugraha Agus Wahyusa. Saya pelajar dengan jurusan Rekayasa Perangkat Lunak di SMK TI Bali Global Denpasar.</p>
+                <p>Saya tertarik pada logika pemrograman dan cara website mengelola data. Saya saat ini sedang mempelajari bahasa pemrograman PHP dan menggunakan MySql untuk mengelola data.</p>
+              </div>
+            </div>
+          </article>
+          <div class="skills-card" aria-labelledby="skills-title">
+            <h2 id="skills-title">Yang saya pelajari</h2>
+            <div class="skill-tabs" role="tablist" aria-label="Bidang kemampuan">
+              <button type="button" role="tab" id="tab-backend" aria-selected="true" aria-controls="panel-backend" tabindex="0">Backend</button>
+              <button type="button" role="tab" id="tab-web" aria-selected="false" aria-controls="panel-web" tabindex="-1">Web</button>
+              <button type="button" role="tab" id="tab-design" aria-selected="false" aria-controls="panel-design" tabindex="-1">Desain</button>
+            </div>
+            <div class="skill-panel" id="panel-backend" role="tabpanel" aria-labelledby="tab-backend" tabindex="0">
+              <div class="skill-tags"><span>PHP</span><span>SQL</span></div>
+              <p>Belajar mengolah data dan membuat fungsi tambah, lihat, ubah, serta hapus pada website.</p>
+            </div>
+            <div class="skill-panel" id="panel-web" role="tabpanel" aria-labelledby="tab-web" tabindex="0" hidden>
+              <div class="skill-tags"><span>HTML</span><span>CSS</span><span>Bootstrap</span></div>
+              <p>Mempelajari struktur halaman, tata letak, dan tampilan website menggunakan HTML, CSS, dan Bootstrap.</p>
+            </div>
+            <div class="skill-panel" id="panel-design" role="tabpanel" aria-labelledby="tab-design" tabindex="0" hidden>
+              <div class="skill-tags"><span>Figma</span></div>
+              <p>Merancang tampilan website sebelum ditulis menjadi kode, termasuk desain website bimbingan belajar Ruang Belajar.</p>
+            </div>
           </div>
         </div>
       </section>
 
-      <section id="about" class="mx-auto max-w-6xl px-5 py-14">
-        <div
-          class="grid gap-8 rounded-2xl border border-line bg-white p-6 md:grid-cols-2 md:p-8"
-        >
-          <div>
-            <p
-              class="inline-block rounded-full bg-sun px-4 py-2 text-sm font-black text-ocean"
-            >
-              About Me
-            </p>
-            <h2 class="mt-4 text-3xl font-black leading-tight md:text-4xl">
-              Saya sedang belajar membuat website yang rapi, responsive, dan
-              mudah digunakan.
-            </h2>
-          </div>
-
-          <div class="text-base leading-8 text-muted md:text-lg">
-            <p>
-              Halo, saya Mang Agus. Saya sedang belajar frontend development
-              dengan HTML, CSS, Tailwind CSS, dan JavaScript. Saya suka membuat
-              tampilan website yang sederhana, bersih, dan nyaman dilihat.
-            </p>
-            <p class="mt-4">
-              Saat ini saya memperkuat dasar-dasar frontend sambil perlahan
-              belajar menuju full stack development. Portfolio ini menjadi
-              tempat saya latihan dan mengumpulkan project yang saya buat.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section id="skills" class="mx-auto max-w-6xl px-5 py-14">
-        <div class="mb-8">
-          <p
-            class="inline-block rounded-full bg-sun px-4 py-2 text-sm font-black text-ocean"
-          >
-            Skills
-          </p>
-          <h2 class="mt-4 text-3xl font-black md:text-4xl">
-            Skill yang sedang saya pelajari.
-          </h2>
-        </div>
-
-        <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-4">
-          <article class="rounded-2xl border border-line bg-card p-5 shadow">
-            <p class="text-3xl font-black text-ocean">01</p>
-            <h3 class="mt-4 text-xl font-black">HTML</h3>
-            <p class="mt-3 leading-7 text-muted">
-              Membuat struktur halaman dengan tag semantic seperti header, main,
-              section, article, dan footer.
-            </p>
-          </article>
-
-          <article class="rounded-2xl border border-line bg-card p-5 shadow">
-            <p class="text-3xl font-black text-ocean">02</p>
-            <h3 class="mt-4 text-xl font-black">CSS</h3>
-            <p class="mt-3 leading-7 text-muted">
-              Mengatur warna, ukuran, margin, padding, border, dan tampilan card
-              yang rapi.
-            </p>
-          </article>
-
-          <article class="rounded-2xl border border-line bg-card p-5 shadow">
-            <p class="text-3xl font-black text-ocean">03</p>
-            <h3 class="mt-4 text-xl font-black">Tailwind CSS</h3>
-            <p class="mt-3 leading-7 text-muted">
-              Menggunakan utility class untuk membuat layout responsive dengan
-              lebih cepat.
-            </p>
-          </article>
-
-          <article class="rounded-2xl border border-line bg-card p-5 shadow">
-            <p class="text-3xl font-black text-ocean">04</p>
-            <h3 class="mt-4 text-xl font-black">JavaScript</h3>
-            <p class="mt-3 leading-7 text-muted">
-              Belajar dasar interaksi supaya website terasa lebih hidup dan
-              mudah digunakan.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section id="projects" class="bg-ice/60 px-5 py-14">
-        <div class="mx-auto max-w-6xl">
-          <div class="mb-8">
-            <p
-              class="inline-block rounded-full bg-sun px-4 py-2 text-sm font-black text-ocean"
-            >
-              Projects
-            </p>
-            <h2 class="mt-4 text-3xl font-black md:text-4xl">
-              Project latihan yang saya buat.
-            </h2>
-          </div>
-
-          <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-            <article class="rounded-2xl border border-line bg-white p-5 shadow">
-              <div class="mb-5 rounded-xl bg-ocean p-5">
-                <div class="h-4 w-28 rounded-full bg-white"></div>
-                <div class="mt-5 grid grid-cols-2 gap-3">
-                  <div class="h-20 rounded-lg bg-sun"></div>
-                  <div class="h-20 rounded-lg bg-ice"></div>
-                </div>
-              </div>
-              <p class="text-sm font-black uppercase text-ocean">HTML + CSS</p>
-              <h3 class="mt-2 text-2xl font-black">Profile Card</h3>
-              <p class="mt-3 leading-7 text-muted">
-                Latihan membuat card sederhana memakai box model, border,
-                padding, dan warna.
-              </p>
-            </article>
-
-            <article class="rounded-2xl border border-line bg-white p-5 shadow">
-              <div class="mb-5 rounded-xl bg-sky p-5">
-                <div class="h-4 w-32 rounded-full bg-white"></div>
-                <div class="mt-5 flex gap-3">
-                  <div class="h-24 flex-1 rounded-lg bg-white"></div>
-                  <div class="h-16 flex-1 rounded-lg bg-sun"></div>
-                  <div class="h-20 flex-1 rounded-lg bg-ice"></div>
-                </div>
-              </div>
-              <p class="text-sm font-black uppercase text-ocean">Responsive</p>
-              <h3 class="mt-2 text-2xl font-black">Feature Grid</h3>
-              <p class="mt-3 leading-7 text-muted">
-                Latihan membuat card yang tersusun satu kolom di mobile dan
-                berubah menjadi grid di layar besar.
-              </p>
-            </article>
-
-            <article class="rounded-2xl border border-line bg-white p-5 shadow">
-              <div class="mb-5 rounded-xl bg-mist p-5">
-                <div class="h-4 w-24 rounded-full bg-ocean"></div>
-                <div class="mt-5 space-y-3">
-                  <div class="h-4 rounded-full bg-white"></div>
-                  <div class="h-4 w-9/12 rounded-full bg-white"></div>
-                  <div class="h-4 w-10/12 rounded-full bg-white"></div>
-                </div>
-              </div>
-              <p class="text-sm font-black uppercase text-ocean">
-                Tailwind CSS
-              </p>
-              <h3 class="mt-2 text-2xl font-black">Portfolio Page</h3>
-              <p class="mt-3 leading-7 text-muted">
-                Halaman portfolio satu halaman berisi hero, skill, project,
-                kontak, dan footer.
-              </p>
-            </article>
+      <section class="contact container section" id="contact" aria-labelledby="contact-title">
+        <div class="contact-panel">
+          <h2 id="contact-title">Kontak</h2>
+          <div class="contact-details">
+            <div class="contact-actions">
+              <a class="contact-link" href="mailto:mangagus2009@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Email Mang Agus: mangagus2009@gmail.com" title="Email: mangagus2009@gmail.com">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3" /><path d="m3 7 9 6 9-6" /></svg>
+              </a>
+              <a class="contact-link" href="https://github.com/komang-agus" target="_blank" rel="noopener noreferrer" aria-label="GitHub Mang Agus" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.3-4.3-2.5-6-3m12 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 19 4.77 5.07 5.07 0 0 0 18.91 1S17.73.65 15 2.48a13.38 13.38 0 0 0-7 0C5.27.65 4.09 1 4.09 1A5.07 5.07 0 0 0 4 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 8 18.13V22" /></svg>
+              </a>
+              <a class="contact-link" href="https://www.instagram.com/mang.agus_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Mang Agus: mang.agus_" title="Instagram: @mang.agus_">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" /></svg>
+              </a>
+            </div>
           </div>
         </div>
       </section>
     </main>
-
-    <footer id="contact" class="border-t border-line bg-white px-5 py-8">
-      <div
-        class="mx-auto grid max-w-6xl gap-6 text-sm font-semibold text-muted md:grid-cols-[1fr_auto] md:items-center"
-      >
-        <div class="flex flex-col justify-center gap-3">
-          <img src="./assets/logo.png" alt="Logo Mang Agus" class="w-45" />
-          <p class="md:whitespace-nowrap">
-            &copy; 2026 Mang Agus. All rights reserved. Built with HTML and
-            Tailwind CSS.
-          </p>
-        </div>
-
-        <div class="md:text-right">
-          <p class="font-black text-ink">Contact</p>
-          <div class="mt-3 flex gap-3 md:justify-end">
-            <a
-              href="#"
-              aria-label="TikTok"
-              class="flex h-11 w-11 items-center justify-center rounded-full border border-line bg-paper text-xl text-ocean transition duration-300 ease-in-out hover:-translate-y-1 hover:bg-ocean hover:text-white hover:shadow-lg"
-            >
-              <i class="fa-brands fa-tiktok" aria-hidden="true"></i>
-            </a>
-
-            <a
-              href="#"
-              aria-label="Instagram"
-              class="flex h-11 w-11 items-center justify-center rounded-full border border-line bg-paper text-xl text-ocean transition duration-300 ease-in-out hover:-translate-y-1 hover:bg-ocean hover:text-white hover:shadow-lg"
-            >
-              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
-            </a>
-
-            <a
-              href="mailto:mangagus2009@gmail.com"
-              aria-label="Email"
-              class="flex h-11 w-11 items-center justify-center rounded-full border border-line bg-paper text-xl text-ocean transition duration-300 ease-in-out hover:-translate-y-1 hover:bg-ocean hover:text-white hover:shadow-lg"
-            >
-              <i class="fa-solid fa-envelope" aria-hidden="true"></i>
-            </a>
-          </div>
-        </div>
-      </div>
-    </footer>
   </body>
 </html>
